@@ -8,7 +8,9 @@ A 25 mm step is nothing if you walk. In a wheelchair it can be a wall. Threshold
 
 The example is a real two-storey clinic. In a wheelchair you can reach 201 of its 202 rooms. Then its one lift stops, and 84 rooms are gone, including all 10 dental treatment rooms. On foot, nothing changes.
 
-[Download the video](video/threshold-demo.mp4?raw=true) (110 seconds, 30 MB) or the [short cut](video/threshold-short.mp4?raw=true) (42 seconds, 9 MB). They are too big to play on this page. The voice is computer-generated, and both have subtitle files beside them.
+**[Watch the video and try it in your browser](https://shhhivam12.github.io/cyberwave-physical-ai/)**
+
+Or download the [full video](video/threshold-demo.mp4?raw=true) (110 seconds, 30 MB) or the [short cut](video/threshold-short.mp4?raw=true) (42 seconds, 9 MB). The voice is computer-generated, and both have subtitle files beside them.
 
 ## Who it is for
 
@@ -16,13 +18,13 @@ Anyone who decides where doors, steps and lifts go: architects, clinic managers,
 
 ## Try it
 
-No account, robot or install is needed for the app. It runs MuJoCo in the browser.
+[Open the app](https://shhhivam12.github.io/cyberwave-physical-ai/web/public/). It needs no account, robot or install, and runs MuJoCo in the browser. To run your own copy:
 
 ```bash
 python3 -m http.server 8123 --directory web/public
 ```
 
-Open http://localhost:8123 and:
+Then open http://localhost:8123. In the app you can:
 
 - turn off the lift, or click a door to block it
 - send a wheelchair to every room at once
@@ -108,6 +110,7 @@ To try another building: `python bim.py building.ifc --name mybuilding`.
 | `chair.py`, `plan.py`, `trips.py`, `practice.py` | The wheelchair, its routes and the physics trials |
 | `audit.py`, `site.json` | The small practice, its fixes and their prices |
 | `workspace.py`, `live.py`, `dog.py` | The link to Cyberwave, the wheelchair and the robot dog |
+| `index.html` | The front page, with the video |
 | `web/public/`, `export_web.py` | The browser app and the data it shows |
 | `video/` | Films the app, speaks the words in `narration.json` and cuts the video |
 

@@ -275,10 +275,16 @@ def lines(cuts, name):
     return out, rate, now
 
 
+CLOCK_COMMA = re.compile(r"(\d\d:\d\d:\d\d),(\d{3})")
+
+
 def subtitles(said, file):
     """A separate file to upload beside the video. Inside it, some players would show them over the captions."""
     clock = lambda t: f"{int(t // 3600):02d}:{int(t // 60 % 60):02d}:{int(t % 60):02d},{int(t * 1000 % 1000):03d}"
-    file.write_text("\n".join(f"{k}\n{clock(start)} --> {clock(end)}\n{text}\n" for k, (start, end, text, _) in enumerate(said, 1)))
+    text = "\n".join(f"{k}\n{clock(start)} --> {clock(end)}\n{words}\n" for k, (start, end, words, _) in enumerate(said, 1))
+    file.write_text(text)
+    # The front page plays the video in a browser, which reads the same lines as WebVTT.
+    file.with_suffix(".vtt").write_text("WEBVTT\n\n" + CLOCK_COMMA.sub(r"\1.\2", text))
 
 
 def add_sound(silent, cuts, name, out):

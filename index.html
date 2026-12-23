@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Threshold: which rooms can everyone really reach?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Threshold reads a building's 3D model, works out which rooms each visitor can reach, and sends a simulated wheelchair to check.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Threshold: which rooms can everyone really reach?">
+<meta property="og:description" content="One lift stops, and 84 rooms of a real clinic are out of reach in a wheelchair. Watch the video, or drive the chair yourself.">
+<meta property="og:url" content="https://shhhivam12.github.io/cyberwave-physical-ai/">
+<meta property="og:image" content="https://shhhivam12.github.io/cyberwave-physical-ai/docs/hero.jpg">
+<meta property="og:image:alt" content="One lift stops. A wheelchair user can reach 117 of 202 rooms.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Hyperlegible;src:url(web/public/fonts/hyperlegible-400.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Hyperlegible;src:url(web/public/fonts/hyperlegible-700.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:Hyperlegible;src:url(web/public/fonts/hyperlegible-800.woff2);font-weight:800;font-display:swap}
+:root{--field:#0a47b3;--deep:#07357f;--soft:#d6e4ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--field);color:#fff;font:18px/1.5 Hyperlegible,"Segoe UI",sans-serif}
+header,main,footer{width:min(1360px,100% - clamp(32px,6vw,96px));margin-inline:auto}
+header{display:flex;align-items:center;gap:10px;padding:20px 0;font-size:20px;font-weight:700}
+header svg{width:40px;height:40px;background:#fff;color:var(--field);border-radius:8px;padding:4px;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+main{display:grid;grid-template-columns:minmax(300px,5fr) 9fr;gap:clamp(28px,4vw,64px);align-items:center;padding:clamp(16px,5vh,64px) 0 clamp(36px,7vh,80px)}
+h1{font-size:clamp(34px,3.7vw,56px);line-height:1.04;font-weight:800;letter-spacing:-.01em;margin:0 0 18px;text-wrap:balance}
+p{margin:0 0 26px;color:var(--soft);max-width:44ch}
+video{display:block;width:100%;aspect-ratio:16/9;background:var(--deep);border-radius:14px}
+.go{display:flex;flex-wrap:wrap;gap:10px}
+.go a{display:inline-flex;align-items:center;min-height:52px;padding:10px 22px;border-radius:12px;font-weight:700;text-decoration:none;background:var(--deep);color:#fff}
+.go a:hover{background:#052a66}
+.go a:first-child{background:#fff;color:var(--deep)}.go a:first-child:hover{background:var(--soft)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.facts{background:var(--deep)}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,56px);width:min(1360px,100% - clamp(32px,6vw,96px));margin:0 auto;padding:clamp(28px,5vh,48px) 0}
+.facts b{display:block;font-size:clamp(30px,3.2vw,46px);line-height:1.1;font-weight:800}
+footer{padding:24px 0 36px;font-size:16px;color:var(--soft)}
+footer a{color:#fff}
+@media(max-width:900px){main{grid-template-columns:1fr;padding-top:8px}main video{order:-1}.facts ul{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="7.5" r="4.5"/><path d="M20 14v15h12l5 11h4M20 20h10"/><path d="M15.5 23.5a10.5 10.5 0 1 0 14.6 13.3"/></svg>Threshold</header>
+<main>
+  <div>
+    <h1>Which rooms of a building can everyone really reach?</h1>
+    <p>A small step is nothing if you walk. In a wheelchair it can be a wall. Threshold reads a building’s 3D model, works out who can get where, and sends a simulated wheelchair to check.</p>
+    <div class="go"><a href="web/public/">Try it in your browser</a><a href="https://github.com/shhhivam12/cyberwave-physical-ai">See the code</a></div>
+  </div>
+  <video controls playsinline preload="metadata" poster="docs/hero.jpg" aria-label="Threshold demo, 110 seconds">
+    <source src="video/threshold-demo.mp4" type="video/mp4">
+    <track kind="captions" src="video/threshold-demo.vtt" srclang="en" label="English">
+  </video>
+</main>
+<div class="facts"><ul>
+  <li><b>84 rooms</b>of a real clinic are lost to a wheelchair user when its one lift stops</li>
+  <li><b>998 of 1,000</b>simulated wheelchair trips through the clinic arrived</li>
+  <li><b>2 to 5 rooms</b>open in a small test clinic, live in Cyberwave, once three things are fixed</li>
+</ul></div>
+<footer>It helps to spot problems early. It does not replace an access audit or asking disabled people. The voice in the video is computer-generated. <a href="https://github.com/shhhivam12/cyberwave-physical-ai#credits">Credits</a></footer>
+</body>
+</html>
