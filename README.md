@@ -8,7 +8,7 @@ A 25 mm step is nothing if you walk. In a wheelchair it can be a wall. Threshold
 
 The example is a real two-storey clinic. In a wheelchair you can reach 201 of its 202 rooms. Then its one lift stops, and 84 rooms are gone, including all 10 dental treatment rooms. On foot, nothing changes.
 
-[Watch the video](video/threshold-demo.mp4) (110 seconds) or the [short cut](video/threshold-short.mp4) (42 seconds). The voice is computer-generated, and both have subtitle files beside them.
+[Download the video](video/threshold-demo.mp4?raw=true) (110 seconds, 30 MB) or the [short cut](video/threshold-short.mp4?raw=true) (42 seconds, 9 MB). They are too big to play on this page. The voice is computer-generated, and both have subtitle files beside them.
 
 ## Who it is for
 
