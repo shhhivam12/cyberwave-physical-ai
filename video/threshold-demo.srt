@@ -1,0 +1,79 @@
+1
+00:00:00,400 --> 00:00:03,173
+This step is only as high as your thumb is wide.
+
+2
+00:00:04,200 --> 00:00:07,122
+But in a wheelchair, it might as well be a wall.
+
+3
+00:00:07,899 --> 00:00:10,545
+So, which rooms can everyone really reach?
+
+4
+00:00:11,600 --> 00:00:19,024
+This is a real clinic. Blue is everywhere a wheelchair can go: two hundred and one, out of two hundred and two rooms.
+
+5
+00:00:19,800 --> 00:00:26,818
+Then its only lift breaks down. Eighty-four rooms are gone, and every dental treatment room is one of them.
+
+6
+00:00:27,400 --> 00:00:30,279
+If you came on foot, you could still reach them all.
+
+7
+00:00:32,200 --> 00:00:36,125
+Doors matter too. Block this one, and seven rooms are lost.
+
+8
+00:00:38,099 --> 00:00:47,465
+But a map is only a claim. So a simulated chair and rider checked it, a thousand times. Nine hundred and ninety-eight trips arrived.
+
+9
+00:00:48,699 --> 00:00:51,644
+You can drive it yourself, right in your browser.
+
+10
+00:00:53,099 --> 00:00:54,635
+Or see it from the chair.
+
+11
+00:00:56,800 --> 00:01:00,874
+Pick a room and follow the dots. This is the way to the dentist.
+
+12
+00:01:03,699 --> 00:01:06,409
+The same test runs live, in Cyberwave.
+
+13
+00:01:08,300 --> 00:01:13,036
+The toilet door is too narrow. Cyberwave raises an alert to say why.
+
+14
+00:01:13,400 --> 00:01:15,106
+The pharmacy has a step.
+
+15
+00:01:17,200 --> 00:01:18,864
+And a bench blocks the lab.
+
+16
+00:01:20,500 --> 00:01:25,086
+Fix all three in a copy of the clinic, and the chair reaches every room.
+
+17
+00:01:27,399 --> 00:01:29,192
+This step keeps a person out.
+
+18
+00:01:30,000 --> 00:01:35,866
+But not a robot dog. It could already reach all five rooms, before anyone fixed a thing.
+
+19
+00:01:37,200 --> 00:01:41,210
+And that first step? Add a small ramp, and the chair rolls right in.
+
+20
+00:01:44,100 --> 00:01:48,110
+Threshold. Find the doors that shut people out, before they do.

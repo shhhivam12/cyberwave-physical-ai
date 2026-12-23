@@ -1,0 +1,32 @@
+[
+ {
+  "grid_mm": 25.0,
+  "width": 0.6,
+  "lift": 201,
+  "no_lift": 117
+ },
+ {
+  "grid_mm": 25.0,
+  "width": 0.66,
+  "lift": 201,
+  "no_lift": 117
+ },
+ {
+  "grid_mm": 25.0,
+  "width": 0.72,
+  "lift": 201,
+  "no_lift": 117
+ },
+ {
+  "grid_mm": 25.0,
+  "width": 0.76,
+  "lift": 200,
+  "no_lift": 117
+ },
+ {
+  "grid_mm": 12.5,
+  "width": 0.66,
+  "lift": 201,
+  "no_lift": 117
+ }
+]

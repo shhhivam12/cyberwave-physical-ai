@@ -1,0 +1,37 @@
+{
+  "voice": "af_heart",
+  "speed": 0.86,
+  "full": [
+    ["stuck", 0.4, "This step is only as high as your thumb is wide."],
+    ["stuck", 4.2, "But in a wheelchair, it might as well be a wall."],
+    ["title", 0.3, "So, which rooms can everyone really reach?"],
+    ["building", 0.6, "This is a real clinic. Blue is everywhere a wheelchair can go: two hundred and one, out of two hundred and two rooms."],
+    ["building", 8.8, "Then its only lift breaks down. Eighty-four rooms are gone, and every dental treatment room is one of them."],
+    ["building", 16.4, "If you came on foot, you could still reach them all."],
+    ["door", 0.2, "Doors matter too. Block this one, and seven rooms are lost."],
+    ["swarm", 0.3, "But a map is only a claim. So a simulated chair and rider checked it, a thousand times. Nine hundred and ninety-eight trips arrived."],
+    ["ground", 0.3, "You can drive it yourself, right in your browser."],
+    ["seat", 0.3, "Or see it from the chair."],
+    ["upstairs", 0.4, "Pick a room and follow the dots. This is the way to the dentist."],
+    ["cyberwave", 0.3, "The same test runs live, in Cyberwave."],
+    ["cyberwave", 4.9, "The toilet door is too narrow. Cyberwave raises an alert to say why."],
+    ["cyberwave", 10.0, "The pharmacy has a step."],
+    ["cyberwave", 13.8, "And a bench blocks the lab."],
+    ["cyberwave", 17.1, "Fix all three in a copy of the clinic, and the chair reaches every room."],
+    ["dog", 0.3, "This step keeps a person out."],
+    ["dog", 2.9, "But not a robot dog. It could already reach all five rooms, before anyone fixed a thing."],
+    ["ramped", 0.4, "And that first step? Add a small ramp, and the chair rolls right in."],
+    ["end", 0.4, "Threshold. Find the doors that shut people out, before they do."]
+  ],
+  "short": [
+    ["stuck", 0.4, "This step is only as high as your thumb is wide."],
+    ["stuck", 4.1, "But in a wheelchair, it might as well be a wall."],
+    ["building", 0.3, "Here, a wheelchair can reach almost every room."],
+    ["building", 3.7, "Then the only lift breaks down. Eighty-four rooms are gone, with every dentist among them."],
+    ["swarm", 0.3, "We checked it with a thousand simulated trips. Nine hundred and ninety-eight arrived."],
+    ["dog", 0.1, "This step keeps a person out."],
+    ["dog", 2.2, "But not a robot dog. It can reach every room already."],
+    ["ramped", 0.3, "Add a small ramp, and the chair rolls right in."],
+    ["end", 0.1, "Threshold. Find the doors that shut people out."]
+  ]
+}

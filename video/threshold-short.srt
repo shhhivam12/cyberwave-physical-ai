@@ -1,0 +1,35 @@
+1
+00:00:00,400 --> 00:00:03,173
+This step is only as high as your thumb is wide.
+
+2
+00:00:04,100 --> 00:00:07,022
+But in a wheelchair, it might as well be a wall.
+
+3
+00:00:07,300 --> 00:00:10,308
+Here, a wheelchair can reach almost every room.
+
+4
+00:00:10,700 --> 00:00:16,758
+Then the only lift breaks down. Eighty-four rooms are gone, with every dentist among them.
+
+5
+00:00:17,500 --> 00:00:23,025
+We checked it with a thousand simulated trips. Nine hundred and ninety-eight arrived.
+
+6
+00:00:24,300 --> 00:00:26,092
+This step keeps a person out.
+
+7
+00:00:26,400 --> 00:00:30,090
+But not a robot dog. It can reach every room already.
+
+8
+00:00:32,500 --> 00:00:35,316
+Add a small ramp, and the chair rolls right in.
+
+9
+00:00:37,600 --> 00:00:40,586
+Threshold. Find the doors that shut people out.

@@ -1,0 +1,247 @@
+{
+  "name": "Neighbourhood clinic",
+  "size": [
+    12.0,
+    8.0
+  ],
+  "wall_height": 1.2,
+  "wall_thickness": 0.12,
+  "entrance": [
+    1.2,
+    1.2
+  ],
+  "destinations": {
+    "Reception": [
+      4.2,
+      1.6
+    ],
+    "Consultation": [
+      2.0,
+      6.4
+    ],
+    "Toilet": [
+      6.2,
+      6.6
+    ],
+    "Pharmacy": [
+      10.2,
+      6.4
+    ],
+    "Lab": [
+      10.2,
+      1.6
+    ]
+  },
+  "walls": [
+    {
+      "id": "south",
+      "from": [
+        0.0,
+        0.0
+      ],
+      "to": [
+        12.0,
+        0.0
+      ]
+    },
+    {
+      "id": "north",
+      "from": [
+        0.0,
+        8.0
+      ],
+      "to": [
+        12.0,
+        8.0
+      ]
+    },
+    {
+      "id": "west",
+      "from": [
+        0.0,
+        0.0
+      ],
+      "to": [
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "id": "east",
+      "from": [
+        12.0,
+        0.0
+      ],
+      "to": [
+        12.0,
+        8.0
+      ]
+    },
+    {
+      "id": "corridor_north",
+      "from": [
+        0.0,
+        5.0
+      ],
+      "to": [
+        12.0,
+        5.0
+      ]
+    },
+    {
+      "id": "room_a",
+      "from": [
+        4.4,
+        5.0
+      ],
+      "to": [
+        4.4,
+        8.0
+      ]
+    },
+    {
+      "id": "room_b",
+      "from": [
+        8.0,
+        5.0
+      ],
+      "to": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "lab_wall",
+      "from": [
+        8.0,
+        0.0
+      ],
+      "to": [
+        8.0,
+        3.2
+      ]
+    },
+    {
+      "id": "lab_north",
+      "from": [
+        8.0,
+        3.2
+      ],
+      "to": [
+        12.0,
+        3.2
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "consultation_door",
+      "wall": "corridor_north",
+      "at": 2.0,
+      "width": 0.95,
+      "sill": 0.0
+    },
+    {
+      "id": "toilet_door",
+      "wall": "corridor_north",
+      "at": 6.2,
+      "width": 0.62,
+      "sill": 0.0
+    },
+    {
+      "id": "pharmacy_door",
+      "wall": "corridor_north",
+      "at": 10.2,
+      "width": 0.95,
+      "sill": 0.1
+    },
+    {
+      "id": "lab_door",
+      "wall": "lab_wall",
+      "at": 1.6,
+      "width": 0.95,
+      "sill": 0.0
+    }
+  ],
+  "furniture": [
+    {
+      "id": "reception_desk",
+      "center": [
+        4.2,
+        0.45
+      ],
+      "size": [
+        1.6,
+        0.5
+      ],
+      "height": 0.9,
+      "movable": false
+    },
+    {
+      "id": "waiting_bench",
+      "center": [
+        7.1,
+        1.6
+      ],
+      "size": [
+        0.45,
+        1.8
+      ],
+      "height": 0.45,
+      "movable": true,
+      "move_to": [
+        6.2,
+        0.45
+      ],
+      "move_size": [
+        1.8,
+        0.45
+      ]
+    },
+    {
+      "id": "consultation_table",
+      "center": [
+        0.8,
+        7.2
+      ],
+      "size": [
+        1.1,
+        0.7
+      ],
+      "height": 0.75,
+      "movable": false
+    },
+    {
+      "id": "pharmacy_counter",
+      "center": [
+        10.2,
+        7.5
+      ],
+      "size": [
+        2.4,
+        0.5
+      ],
+      "height": 1.0,
+      "movable": false
+    }
+  ],
+  "bodies": {
+    "walking": {
+      "radius": 0.25,
+      "step_over": 0.2
+    },
+    "wheelchair": {
+      "radius": 0.36,
+      "step_over": 0.013
+    }
+  },
+  "fixes": {
+    "door_width": 0.95,
+    "cost": {
+      "widen_door": 400,
+      "ramp_sill": 60,
+      "remove_sill": 250,
+      "move_furniture": 0
+    }
+  }
+}

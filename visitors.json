@@ -1,0 +1,8 @@
+{
+  "walking": {"label": "Person walking", "width": 0.5, "length": 0.3, "height": 1.75, "step_over": 0.2, "stairs": true},
+  "wheelchair": {"label": "Wheelchair user", "width": 0.66, "length": 1.22, "height": 1.35, "step_over": 0.013, "stairs": false},
+  "pushchair": {"label": "Parent with pushchair", "width": 0.6, "length": 1.5, "height": 1.75, "step_over": 0.05, "stairs": false},
+  "stretcher": {"label": "Ambulance stretcher", "width": 0.58, "length": 2.0, "height": 1.2, "step_over": 0.02, "stairs": false},
+  "robot": {"label": "Delivery robot", "width": 0.6, "length": 0.8, "height": 1.2, "step_over": 0.02, "stairs": false},
+  "robot_dog": {"label": "Robot dog", "width": 0.31, "length": 0.7, "height": 0.45, "step_over": 0.16, "stairs": true}
+}

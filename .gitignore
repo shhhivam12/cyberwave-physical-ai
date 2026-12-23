@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+cache/
+out/
+guide/
+.DS_Store
+*.ifc
+video/voices/
